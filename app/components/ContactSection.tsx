@@ -43,12 +43,12 @@ export default function ContactSection({ contact }: { contact: ContactData }) {
       {/* Header */}
       <div className="mb-10 md:mb-14">
         <h2
-          className="text-[4.5rem] md:text-[7rem] lg:text-[9rem] leading-none text-white"
+          className="text-[3rem] sm:text-[4.5rem] md:text-[7rem] lg:text-[9rem] leading-none text-white reveal dissolve"
           style={{ fontFamily: "var(--font-bebas-neue)" }}
         >
           Get In Touch
         </h2>
-        <p className="text-zinc-400 text-sm mt-3 max-w-md leading-relaxed">
+        <p className="text-zinc-400 text-sm mt-3 max-w-md leading-relaxed reveal dissolve">
           {contact.tagline}
         </p>
       </div>
@@ -57,7 +57,7 @@ export default function ContactSection({ contact }: { contact: ContactData }) {
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
 
         {/* ── Left column: contact info ── */}
-        <div className="flex flex-col gap-3">
+        <div className="flex flex-col gap-3 reveal-left">
 
           {/* Email */}
           <a
@@ -152,7 +152,7 @@ export default function ContactSection({ contact }: { contact: ContactData }) {
         </div>
 
         {/* ── Right column: form ── */}
-        <div>
+        <div className="reveal-right">
           {sent ? (
             <div className="h-full flex flex-col items-center justify-center gap-4 border border-zinc-800 rounded-2xl p-10 bg-zinc-900/40 backdrop-blur-sm text-center">
               <div className="w-14 h-14 rounded-full bg-orange-500/10 border border-orange-500/30 flex items-center justify-center text-orange-400">

@@ -29,12 +29,12 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
       {/* Hero area */}
       <div className="relative w-full overflow-hidden">
         {project.cover ? (
-          <div className="relative h-64 md:h-80">
+          <div className="relative h-44 sm:h-56 md:h-72">
             <Image src={project.cover} alt={project.title} fill className="object-cover" priority />
             <div className="absolute inset-0 bg-linear-to-b from-black/20 via-transparent to-black/80" />
           </div>
         ) : (
-          <div className="relative h-52 md:h-64 bg-zinc-950 overflow-hidden">
+          <div className="relative h-40 sm:h-48 md:h-60 bg-zinc-950 overflow-hidden">
             <div className="absolute inset-0 project-card-grid opacity-20" />
             <span
               className="absolute right-16 top-1/2 -translate-y-1/2 leading-none text-white/[0.04] pointer-events-none select-none"
@@ -84,7 +84,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
 
         {/* Title */}
         <h1
-          className="text-[3.5rem] md:text-[5.5rem] leading-none text-white mb-4"
+          className="text-[2.5rem] sm:text-[3.5rem] md:text-[5rem] leading-none text-white mb-4"
           style={{ fontFamily: "var(--font-bebas-neue)" }}
         >
           {project.title}

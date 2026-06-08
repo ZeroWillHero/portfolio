@@ -27,12 +27,12 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
 
   return (
     <main className="p-2 min-h-screen bg-linear-to-br from-black via-zinc-900 to-zinc-700 text-white animate-page-fade-in">
-      <section className="relative mx-auto w-full max-w-3xl px-4 pt-28 pb-20">
+      <section className="relative mx-auto w-full max-w-3xl px-4 pt-16 sm:pt-20 md:pt-28 pb-20">
         <NavBar />
 
         <Link
           href="/blog"
-          className="inline-flex items-center gap-1 text-xs text-zinc-500 hover:text-orange-400 transition-colors duration-200 mb-10 nav-item-smooth"
+          className="inline-flex items-center gap-1 text-xs text-zinc-500 hover:text-orange-400 transition-colors duration-200 mb-6 md:mb-10 nav-item-smooth"
         >
           ← Back to blog
         </Link>
@@ -45,7 +45,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           ))}
         </div>
 
-        <h1 className={`${bebasNeue.className} text-[3.5rem] md:text-[5rem] leading-none text-white mb-4`}>
+        <h1 className={`${bebasNeue.className} text-[2.5rem] sm:text-[3.5rem] md:text-[5rem] leading-none text-white mb-4`}>
           {blog.title}
         </h1>
 

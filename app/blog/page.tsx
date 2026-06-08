@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { Bebas_Neue } from 'next/font/google'
 import { NavBar } from '@/app/components/NavBar'
+import GsapReveal from '@/app/components/GsapReveal'
 import { getAllBlogs } from '@/lib/blogs'
 
 const bebasNeue = Bebas_Neue({ subsets: ['latin'], weight: '400' })
@@ -16,13 +17,13 @@ export default function BlogPage() {
 
   return (
     <main className="p-2 min-h-screen bg-linear-to-br from-black via-zinc-900 to-zinc-700 text-white animate-page-fade-in">
-      <section className="relative mx-auto w-full max-w-4xl px-4 pt-28 pb-16">
+      <section className="relative mx-auto w-full max-w-4xl px-4 pt-16 sm:pt-20 md:pt-28 pb-16">
         <NavBar />
 
-        <h1 className={`${bebasNeue.className} text-[5rem] md:text-[7rem] leading-none text-white mb-2`}>
+        <h1 className={`${bebasNeue.className} text-[3.5rem] sm:text-[5rem] md:text-[7rem] leading-none text-white mb-2 reveal dissolve`}>
           Blog
         </h1>
-        <p className="text-zinc-400 text-sm mb-12">
+        <p className="text-zinc-400 text-sm mb-12 reveal dissolve">
           Thoughts, guides, and notes from my journey as a developer.
         </p>
 
@@ -31,7 +32,7 @@ export default function BlogPage() {
         ) : (
           <div className="flex flex-col gap-6">
             {blogs.map(blog => (
-              <Link key={blog.slug} href={`/blog/${blog.slug}`} className="group block">
+              <Link key={blog.slug} href={`/blog/${blog.slug}`} className="group block reveal dissolve">
                 <article className="border border-zinc-800 rounded-xl p-6 bg-zinc-900/40 backdrop-blur-sm transition-all duration-300 group-hover:border-orange-500/60 group-hover:bg-zinc-900/70">
                   <div className="flex flex-wrap items-center gap-2 mb-3">
                     {blog.tags.map(tag => (
@@ -41,7 +42,7 @@ export default function BlogPage() {
                     ))}
                   </div>
 
-                  <h2 className={`${bebasNeue.className} text-3xl md:text-4xl text-white leading-tight mb-2 group-hover:text-orange-400 transition-colors duration-200`}>
+                  <h2 className={`${bebasNeue.className} text-2xl md:text-3xl text-white leading-tight mb-2 group-hover:text-orange-400 transition-colors duration-200`}>
                     {blog.title}
                   </h2>
 
@@ -63,6 +64,7 @@ export default function BlogPage() {
           </div>
         )}
       </section>
+      <GsapReveal />
     </main>
   )
 }

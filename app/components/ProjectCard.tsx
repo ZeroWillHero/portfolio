@@ -28,7 +28,7 @@ export default function ProjectCard({ project }: { project: ProjectMeta }) {
   return (
     <div
       onClick={() => router.push(`/projects/${project.slug}`)}
-      className="group flex flex-col border border-zinc-800 rounded-2xl overflow-hidden bg-zinc-900/40 backdrop-blur-sm cursor-pointer transition-all duration-300 hover:border-orange-500/50 hover:bg-zinc-900/70 hover:-translate-y-1"
+      className="reveal-card group flex flex-col border border-zinc-800 rounded-2xl overflow-hidden bg-zinc-900/40 backdrop-blur-sm cursor-pointer transition-all duration-300 hover:border-orange-500/50 hover:bg-zinc-900/70 hover:-translate-y-1"
     >
       {/* Cover image or styled placeholder */}
       <div className="relative h-48 overflow-hidden bg-zinc-950 shrink-0">
